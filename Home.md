@@ -1,5 +1,5 @@
 #1DV437 - Project
-More to come... [Under development]
+More to come... [Under development]  
 ---  
 ####Game name: "Shape up"
 ###G#ame type: "2D platformer"
